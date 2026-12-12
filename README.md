@@ -25,5 +25,5 @@ This package reproduces every table and figure of the manuscript "Beyond uptime:
 
 ## Citation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24578452.svg)](https://doi.org/10.5281/zenodo.24578452)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24578452.svg)](https://doi.org/10.5281/zenodo.25114280)
 
