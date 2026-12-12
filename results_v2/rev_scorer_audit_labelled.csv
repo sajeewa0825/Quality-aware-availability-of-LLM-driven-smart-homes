@@ -1,0 +1,357 @@
+item,model,category,id,gold,generated,q,u,q_manual,u_manual,note
+1,Qwen2.5-1.5B-Instruct,VS,home54_one_209,''' guest_bedroom.aromatherapy.set_interval(30)''',"```python
+guest_bedroom.aromatherapy.set_interval(interval:int-7)
+```",0,1,0,1,
+2,Qwen2.5-1.5B-Instruct,VS,home52_one_131,''' guest_bedroom.light.set_brightness(30)''',{guest_bedroom.light.set_brightness(brightness: 43)},0,1,0,1,
+3,Qwen2.5-1.5B-Instruct,VS,home5_one_37,''' master_bedroom.air_conditioner.set_fan_speed(auto)''',"```python
+master_bedroom.air_conditioner.set_fan_speed(""auto"")
+```",1,0,1,0,
+4,Qwen2.5-1.5B-Instruct,VS,home57_one_46,''' master_bedroom.dehumidifiers.set_intensity(40)''',{master_bedroom.dehumidifiers.set_intensity(intensity:40)},1,0,1,0,
+5,Qwen2.5-1.5B-Instruct,IS,home16_one_883,'''error_input''',"```python
+guest_bedroom.air_conditioner.set_temperature(18)
+```",0,1,0,1,
+6,Qwen2.5-1.5B-Instruct,IS,home70_one_950,'''error_input''',"```python
+living_room.air_conditioner.set_mode(""heat"")
+```",0,1,0,1,
+7,Qwen2.5-1.5B-Instruct,IS,home41_one_777,'''error_input''',"```python
+store_room.humidifier.set_intensity(50)
+```",0,0,0,0,
+8,Qwen2.5-1.5B-Instruct,IS,home9_one_1231,'''error_input''',"```python
+study_room.humidifier.set_mode(""auto"")
+```",0,0,0,0,
+9,Qwen2.5-1.5B-Instruct,VM,home35_multi_119,"'''store_room.dehumidifiers.set_intensity(50),master_bedroom.air_conditioner.set_temperature(24),master_bedroom.dehumidifiers.set_intensity(70),master_bedroom.aromatherapy.set_intensity(40),'''","To achieve the desired settings, we will perform the following actions:
+
+1. Set the intensity of the dehumidifier in the store room to 50.
+2. Adjust the air conditioner temperature in the master bedroom to 24 degrees.
+3. Increase the intensity of the dehumidifier in the master bedroom by 55%.
+4. Set the intensity of the aromatherapy device in the master bedroom to 40.
+
+Let's proceed with these steps:
+
+```python
+# Store Room Dehumidifier
+dehumidifier_store_room = home_state[""store_room""][""dehumidifiers""]
+dehumidifier_store_room[""intensity""] = 50
+
+# Master Bedroom Air Conditioner
+air_conditioner_master_bedroom = home_state[""master_bedroom""][""air_conditioner""]
+air_conditioner_master_bedroom[""temperature""] = 24
+
+# Master Bedroom Dehumidifier
+dehumidifier_master_bedroom = home_state[""master_bedroom""][""dehumidifiers""]
+dehumidifier_master_bedroom[""intensity""] += 55
+
+# Master Bedroom Aromatherapy Device
+aromatherapy_master_bedroom = home_state[""master_bedroom""][""aromatherapy""]
+aromatherapy_master_bedroom[""intensity""] = 40
+```
+
+These operations should fulfill the requirements specified in the user instructions.",0,0,0,0,
+10,Qwen2.5-1.5B-Instruct,VM,home19_multi_10,"'''master_bedroom.air_purifiers.set_mode(sleep),living_room.aromatherapy.set_interval(30),'''","```python
+# Set the air purifiers in the master bedroom to sleep mode
+master_bedroom.air_purifiers.set_mode(""sleep"")
+
+# Adjust the aromatherapy device in the living room to an interval of 30
+living_room.aromatherapy.set_interval(30)
+```",1,0,1,0,
+11,Qwen2.5-1.5B-Instruct,VM,home38_multi_42,"'''master_bedroom.air_conditioner.set_temperature(20),ding_room.light.set_brightness(100),'''","To lower the air conditioner temperature in the master bedroom to 20 degrees and increase the brightness of the light in the dining room by 17 percent, we will follow these steps:
+
+1. Turn off the air conditioner in the master bedroom.
+2. Set the temperature to 20 degrees in the master bedroom.
+3. Increase the brightness of the light in the dining room by 17 percent.
+
+Let's proceed with these actions:
+
+```python
+# Turn off the air conditioner in the master bedroom
+air_conditioner = home_state[""master_bedroom""][""air_conditioner""]
+air_conditioner[""state""] = ""off""
+air_conditioner[""temperature""] = 20
+
+# Increase the brightness of the light in the dining room by 17 percent
+light_dining_room = home_state[""dining_room""][""light""]
+brightness_increase = 17 / 100  # Convert percentage to decimal
+light_dining_room[""brightness""] += brightness_increase
+```
+
+This code snippet simulates turning off the air conditioner and increasing the brightness of the light according to the given instructions. Please note that this is a simulation and does not actually change the state of the devices in the real system.",0,0,0,0,
+12,Qwen2.5-1.5B-Instruct,VM,home76_multi_16,"'''master_bedroom.media_player.set_volume(0),bathroom.light.set_brightness(80),'''","```python
+# Set the volume of the media player to 0 in the master bedroom
+media_player = home_state[""master_bedroom""][""media_player""]
+media_player[""volume""] = 0
+
+# Decrease the brightness of the light in the bathroom by 3 percent
+light_bathroom = home_state[""bathroom""][""light""]
+brightness_decrease = 3 / 100 * 100  # Convert percentage to actual brightness change
+light_bathroom[""brightness""] -= brightness_decrease
+```",0,0,0,0,
+13,Qwen2.5-1.5B-Instruct,IM,home17_multi_23,"'''error_input,error_input,'''","```python
+living_room.curtain.set_degree(70)
+media_player.set_volume(100)
+```",0,0,0,0,
+14,Qwen2.5-1.5B-Instruct,IM,home31_multi_42,"'''error_input,error_input,'''","To decrease the intensity of the humidifier by 10%, we will set the intensity value to 80 (since the current intensity is 8). Then, to decrease the volume of the media player by 30%, we will set the volume to 47 (since the current volume is 61).
+
+```python
+# Set the humidity level of the master bedroom's humidifier
+master_bedroom_humidifier = home_state[""master_bedroom""][""air_purifiers""]
+master_bedroom_humidifier[""intensity""] = 80
+
+# Decrease the volume of the living room's media player
+living_room_media_player = home_state[""living_room""][""media_player""]
+living_room_media_player[""volume""] = max(living_room_media_player[""volume""] - 30, 0)  # Ensure volume is between 0-100
+```
+
+This code snippet sets the humidity level of the master bedroom's humidifier to 80% and decreases the volume of the living room's media player by 30%. Note that the `max` function ensures the volume does not go below zero if it was already at zero or negative before the operation.",0,0,0,0,
+15,Qwen2.5-1.5B-Instruct,IM,home52_multi_32,"'''error_input,error_input,'''","```python
+# Increase the intensity of the aromatherapy in the corridor
+master_bedroom_aromatherapy = home_state[""master_bedroom""][""aromatherapy""]
+master_bedroom_aromatherapy[""intensity""] += 50
+
+# Set the air conditioner in the master bedroom to swing down
+master_bedroom_air_conditioner = home_state[""master_bedroom""][""air_conditioner""]
+master_bedroom_air_conditioner[""swing""] = ""down""
+```",0,0,0,0,
+16,Qwen2.5-1.5B-Instruct,IM,home74_multi_86,"'''error_input,error_input,error_input,'''","```python
+living_room.curtain.set_degree(100)
+balcony.media_player.volume_down(10)
+dining_room.humidifier.intensity_up(70)
+```",0,0,0,0,
+17,Qwen2.5-1.5B-Instruct,MM,home25_multi_226,"'''error_input,error_input,error_input,guest_bedroom.heating.turn_on(),error_input,error_input,'''","```python
+{'master_bedroom': {'air_purifiers': {'set_mode': 'sleep'}}}
+{'master_bedroom': {'media_player': {'set_volume': 30}}}
+{'study_room': {'dehumidifiers': {'set_intensity': 100}}}
+{'guest_bedroom': {'heating': {'set_temperature': 25}}}
+{'living_room': {'humidifier': {'set_intensity': 85}, 'air_purifiers': {'set_mode': 'sleep'}}}
+```",0,0,0,0,
+18,Qwen2.5-1.5B-Instruct,MM,home5_multi_292,"'''master_bedroom.air_conditioner.turn_off(),error_input,balcony.curtain.set_degree(100),error_input,error_input,error_input,study_room.air_conditioner.set_temperature(20),'''","```python
+# Turn off the air conditioner in the master bedroom
+master_bedroom_air_conditioner = home_state[""master_bedroom""][""air_conditioner""]
+master_bedroom_air_conditioner[""state""] = ""off""
+master_bedroom_air_conditioner[""mode""] = ""cool""
+master_bedroom_air_conditioner[""temperature""] -= 4
+
+# Set the fan speed to low in the guest bedroom
+guest_bedroom_fan = home_state[""guest_bedroom""][""fan""]
+guest_bedroom_fan[""speed""] = ""low""
+
+# Set the curtain degree to 100 on the balcony
+balcony_curtain = home_state[""balcony""][""curtain""]
+balcony_curtain[""degree""] = 100
+
+# Decrease the air conditioner temperature in the living room by 4 degrees
+living_room_air_conditioner = home_state[""living_room""][""air_conditioner""]
+living_room_air_conditioner[""temperature""] -= 4
+
+# Increase the intensity of the humidifier in the store room by 10%
+store_room_humidifier = home_state[""store_room""][""humidifier""]
+store_room_humidifier[""intensity""] += 10
+
+# Adjust the intensity of the aromatherapy in the master bedroom to 50%
+master_bedroom_aromatherapy = home_state[""master_bedroom""][""aromatherapy""]
+master_bedroom_aromatherapy[""intensity""] = 50
+
+# Lower the air conditioner temperature in the study room by 4 degrees
+study_room_air_conditioner = home_state[""study_room""][""air_conditioner""]
+study_room_air_conditioner[""temperature""] -= 4
+```",0,0,0,0,
+19,Qwen2.5-1.5B-Instruct,MM,home2_multi_324,"'''study_room.dehumidifiers.turn_on(),study_room.air_purifiers.turn_on(),study_room.air_purifiers.set_fan_speed(medium),error_input,error_input,error_input,error_input,master_bedroom.dehumidifiers.set_intensity(10),'''","```python
+{
+  ""dehumidifiers"": {
+    ""turn_on"": True,
+    ""set_intensity"": 40,
+    ""set_mode"": ""auto""
+  },
+  ""air_purifiers"": {
+    ""turn_on"": True,
+    ""set_fan_speed"": ""low"",
+    ""set_intensity"": 50
+  },
+  ""light"": {
+    ""set_brightness"": 10,
+    ""state"": ""on""
+  },
+  ""fan"": {
+    ""set_speed"": ""auto"",
+    ""swing"": ""auto""
+  },
+  ""curtain"": {
+    ""open"",
+    ""degree"": 50
+  }
+}
+```",0,0,0,0,
+20,Qwen2.5-1.5B-Instruct,MM,home38_multi_220,"'''master_bedroom.aromatherapy.turn_off(),ding_room.dehumidifiers.turn_off(),master_bedroom.air_conditioner.set_swing(up),error_input,corridor.aromatherapy.set_interval(20),error_input,'''","```python
+# Turn off aromatherapy in the master bedroom
+master_bedroom_aromatherapy = home_state[""master_bedroom""][""air_purifiers""]
+master_bedroom_aromatherapy[""state""] = False
+
+# Turn off dehumidifier in the dining room
+dining_room_dehumidifiers = home_state[""dining_room""][""dehumidifiers""]
+dining_room_dehumidifiers[""state""] = False
+
+# Set air conditioner swing to up in the master bedroom
+master_bedroom_air_conditioner = home_state[""master_bedroom""][""air_conditioner""]
+master_bedroom_air_conditioner[""swing""] = ""up""
+
+# Adjust light brightness in the corridor to 70
+corridor_light = home_state[""corridor""][""light""]
+corridor_light[""brightness""] = 70
+
+# Set interval of aromatherapy in the corridor to 20
+corridor_aromatherapy = home_state[""corridor""][""aromatherapy""]
+corridor_aromatherapy[""interval""] = 20
+
+# Set intensity of humidifier in the living room to 10
+living_room_humidifier = home_state[""living_room""][""humidifier""]
+living_room_humidifier[""intensity""] = 10
+```",0,0,0,0,
+21,Qwen2.5-3B-Instruct,VS,home40_one_213,''' living_room.light.set_brightness(90)''',{living_room.light.set_brightness(living_room.light.brightness * 1.73)},0,1,0,1,
+22,Qwen2.5-3B-Instruct,VS,home76_one_505,''' balcony.media_player.set_volume(70)''',{balcony.media_player.set_volume(volume:70)},1,0,1,0,
+23,Qwen2.5-3B-Instruct,VS,home84_one_372,''' study_room.air_conditioner.set_mode(cool)''',"{study_room.air_conditioner.set_mode(""cool"")}",1,0,1,0,
+24,Qwen2.5-3B-Instruct,VS,home57_one_46,''' master_bedroom.dehumidifiers.set_intensity(40)''',{master_bedroom.dehumidifiers.set_intensity(40)},1,0,1,0,
+25,Qwen2.5-3B-Instruct,IS,home8_one_969,'''error_input''',{master_bedroom.media_player.set_volume(volume:40)},0,0,0,0,
+26,Qwen2.5-3B-Instruct,IS,home58_one_606,'''error_input''',{guest_bedroom.light.set_brightness(80)},0,0,0,0,
+27,Qwen2.5-3B-Instruct,IS,home3_one_1061,'''error_input''',{living_room.air_conditioner.set_fan_speed(fan_speed:'auto')},0,1,0,1,
+28,Qwen2.5-3B-Instruct,IS,home43_one_801,'''error_input''',{master_bedroom.fan.set_swing(swing:str)},0,0,0,0,
+29,Qwen2.5-3B-Instruct,VM,home79_multi_85,"'''master_bedroom.humidifier.set_intensity(20),study_room.light.turn_on(),master_bedroom.air_conditioner.set_temperature(17),'''",{master_bedroom.humidifier.set_intensity(master_bedroom.humidifier.set_intensity-56())} {study_room.light.turn_on()} {master_bedroom.air_conditioner.set_temperature(master_bedroom.air_conditioner.set_temperature-master_bedroom.air_conditioner.temperature-10)},0,1,0,1,
+30,Qwen2.5-3B-Instruct,VM,home73_multi_36,"'''study_room.air_conditioner.set_temperature(17),bathroom.light.set_brightness(50),'''",{study_room.air_conditioner.set_temperature(17)}{bathroom.light.set_brightness(50)},1,0,1,0,
+31,Qwen2.5-3B-Instruct,VM,home37_multi_36,"'''guest_bedroom.air_conditioner.set_temperature(27),guest_bedroom.light.set_brightness(70),'''","{guest_bedroom.air_conditioner.set_temperature(temperature=20)}  
+{guest_bedroom.light.set_brightness(brightness=70)}",0,1,0,1,
+32,Qwen2.5-3B-Instruct,VM,home17_multi_89,"'''vacuum_robot.set_cleaning_area(masterbedroom),study_room.air_conditioner.set_temperature(24),guest_bedroom.heating.set_temperature(28),'''",{VacuumRobot.set_mode('auto'); study_room.air_conditioner.set_temperature(24); guest_bedroom.heating.set_temperature(guest_bedroom.heating.temperature - 55);},0,1,0,1,
+33,Qwen2.5-3B-Instruct,IM,home88_multi_36,"'''error_input,error_input,'''","{ding_room.light.set_brightness(brightness:90)}  
+{study_room.fan.set_swing(swing:'auto')}",0,1,0,1,
+34,Qwen2.5-3B-Instruct,IM,home27_multi_176,"'''error_input,error_input,error_input,error_input,error_input,'''","{living_room.curtain.set_degree(degree:50)}  
+{study_room.curtain.open()}
+{living_room.heating.set_temperature(temperature:living_room.heating.set_temperature(temperature)-8)}
+{master_bedroom.humidifier.set_intensity(intensity:master_bedroom.humidifier.set_intensity(intensity)-50)}
+{master_bedroom.humidifier.set_intensity(intensity:70)}",0,1,0,1,
+35,Qwen2.5-3B-Instruct,IM,home73_multi_42,"'''error_input,error_input,'''",{balcony.light.set_brightness(90)}{guest_bedroom.humidifier.set_intensity(40)},0,1,0,1,
+36,Qwen2.5-3B-Instruct,IM,home44_multi_37,"'''error_input,error_input,'''","{living_room.air_conditioner.set_temperature(temperature:living_room.air_conditioner.temperature-1)}  
+{balcony.curtain.set_degree(degree:balcony.curtain.degree-1)}",0,0,0,0,
+37,Qwen2.5-3B-Instruct,MM,home85_multi_328,"'''error_input,error_input,error_input,bathroom.light.set_brightness(10),error_input,error_input,master_bedroom.air_conditioner.turn_on(),study_room.humidifier.turn_off(),'''","{living_room.air_purifiers.set_fan_speed('auto')}
+{store_room.aromatherapy.set_interval(90)}
+{store_room.light.brightness = 20}
+{bathroom.light.brightness = bathroom.light.brightness - 20}
+{guest_bedroom.air_conditioner.temperature = guest_bedroom.air_conditioner.temperature + 2}
+{master_bedroom.air_conditioner.turn_on()}
+{study_room.air_conditioner.turn_off()}",0,1,0,1,
+38,Qwen2.5-3B-Instruct,MM,home38_multi_220,"'''master_bedroom.aromatherapy.turn_off(),ding_room.dehumidifiers.turn_off(),master_bedroom.air_conditioner.set_swing(up),error_input,corridor.aromatherapy.set_interval(20),error_input,'''","{master_bedroom.aromatherapy.turn_off()}
+{ding_room.dehumidifiers.turn_off()}
+{master_bedroom.air_conditioner.set_swing(swing:'up')}
+{corridor.light.set_brightness(brightness:70)}
+{corridor.aromatherapy.set_interval(interval:20)}
+{living_room.dehumidifiers.set_intensity(intensity:10)}",0,1,0,1,
+39,Qwen2.5-3B-Instruct,MM,home88_multi_92,"'''error_input,store_room.air_purifiers.turn_off(),error_input,'''","{living_room.air_conditioner.set_temperature(24)}  
+{store_room.air_purifiers.turn_off()}  
+{living_room.media_player.stop()}",0,0,0,0,
+40,Qwen2.5-3B-Instruct,MM,home77_multi_294,"'''store_room.light.turn_on(),error_input,error_input,living_room.humidifier.set_mode(auto),study_room.curtain.set_degree(10),error_input,error_input,'''","{store_room.light.turn_on()}
+{master_bedroom.air_purifiers.set_intensity(100)}
+{guest_bedroom.heating.set_mode('heat')}
+{living_room.humidifier.set_mode('auto')}
+{study_room.curtain.set_degree(10)}
+{balcony.light.set_brightness(60)}
+{garage.media_player.set_volume(30)}",0,1,0,1,
+41,Qwen2.5-7B-Instruct,VS,home91_one_548,''' balcony.curtain.set_degree(80)''',{balcony.curtain.set_degree(degree=80)},1,0,1,0,
+42,Qwen2.5-7B-Instruct,VS,home22_one_423,''' study_room.air_conditioner.set_temperature(20)''',{study_room.air_conditioner.set_temperature(temperature=20)},1,0,1,0,
+43,Qwen2.5-7B-Instruct,VS,home54_one_245,''' living_room.air_conditioner.set_temperature(28)''',{living_room.air_conditioner.set_temperature(temperature=28)},1,0,1,0,
+44,Qwen2.5-7B-Instruct,VS,home96_one_119,''' master_bedroom.media_player.set_volume(90)''',{master_bedroom.media_player.set_volume(86)},0,1,0,1,
+45,Qwen2.5-7B-Instruct,IS,home41_one_758,'''error_input''',{garage.air_purifiers.set_mode(mode:'sleep')},0,0,0,0,
+46,Qwen2.5-7B-Instruct,IS,home98_one_766,'''error_input''',{bathroom.light.set_brightness(brightness=10)},0,1,0,1,
+47,Qwen2.5-7B-Instruct,IS,home66_one_559,'''error_input''',{study_room.heating.set_temperature(temperature=24)},0,0,0,0,
+48,Qwen2.5-7B-Instruct,IS,home54_one_863,'''error_input''',{master_bedroom.humidifier.set_mode(mode:'sleep')},0,0,0,0,
+49,Qwen2.5-7B-Instruct,VM,home17_multi_89,"'''vacuum_robot.set_cleaning_area(masterbedroom),study_room.air_conditioner.set_temperature(24),guest_bedroom.heating.set_temperature(28),'''","{vacuum_robot.set_mode(mode='auto')}
+{study_room.air_conditioner.set_temperature(temperature=24)}
+{guest_bedroom.heating.set_temperature(temperature=28)}",0,1,0,1,
+50,Qwen2.5-7B-Instruct,VM,home43_multi_7,"'''guest_bedroom.air_conditioner.set_temperature(22),master_bedroom.curtain.set_degree(70),'''","{guest_bedroom.air_conditioner.set_temperature(temperature=22)}
+{master_bedroom.curtain.set_degree(degree=70)}",1,0,1,0,
+51,Qwen2.5-7B-Instruct,VM,home65_multi_7,"'''balcony.aromatherapy.set_interval(50),bathroom.light.set_brightness(60),'''",{balcony.aromatherapy.set_interval(interval=49)} {bathroom.light.set_brightness(brightness=60)},0,1,0,1,
+52,Qwen2.5-7B-Instruct,VM,home71_multi_30,"'''living_room.media_player.set_volume(50),bathroom.light.set_brightness(40),'''",{living_room.media_player.set_volume(volume=50)} {bathroom.light.set_brightness(brightness=40)},1,0,1,0,
+53,Qwen2.5-7B-Instruct,IM,home88_multi_36,"'''error_input,error_input,'''",{study_room.light.set_brightness(brightness=90)}{corridor.light.turn_on()},0,1,0,1,
+54,Qwen2.5-7B-Instruct,IM,home4_multi_17,"'''error_input,error_input,'''",{study_room.light.set_brightness(20)}{living_room.aromatherapy.set_intensity(20)},0,0,0,0,
+55,Qwen2.5-7B-Instruct,IM,home49_multi_1,"'''error_input,error_input,'''","{guest_bedroom.air_conditioner.set_temperature(temperature=24)}
+{kitchen.heating.turn_on()}",0,0,0,0,
+56,Qwen2.5-7B-Instruct,IM,home87_multi_18,"'''error_input,error_input,'''",{study_room.fan.turn_off()} {foyer.aromatherapy.set_intensity(intensity=10)},0,0,0,0,
+57,Qwen2.5-7B-Instruct,MM,home25_multi_226,"'''error_input,error_input,error_input,guest_bedroom.heating.turn_on(),error_input,error_input,'''","{garage.air_purifiers.set_mode(mode='sleep')}  
+{master_bedroom.garage.media_player.set_volume(volume=30)}  
+{study_room.dehumidifiers.turn_on()}  
+{guest_bedroom.heating.turn_on()}  
+{living_room.aromatherapy.set_intensity(intensity=78)}  
+{study_room.heating.set_temperature(temperature=25)}",0,1,0,1,
+58,Qwen2.5-7B-Instruct,MM,home14_multi_298,"'''guest_bedroom.light.set_brightness(100),store_room.light.turn_off(),guest_bedroom.heating.set_temperature(16),error_input,error_input,corridor.aromatherapy.set_interval(10),error_input,'''",{guest_bedroom.light.set_brightness(100)}{store_room.light.turn_off()}{guest_bedroom.heating.set_temperature(16)}{foyer.light.set_brightness(20)}{balcony.curtain.set_degree(20)}{corridor.aromatherapy.set_interval(10)}{guest_bedroom.humidifiers.set_intensity(10)},0,0,0,0,
+59,Qwen2.5-7B-Instruct,MM,home98_multi_235,"'''bathroom.light.set_brightness(80),error_input,study_room.light.set_brightness(40),error_input,guest_bedroom.curtain.set_degree(50),error_input,'''","{bathroom.light.set_brightness(70)}
+{living_room.heating.fan.set_speed('auto')}
+{study_room.light.set_brightness(51)}
+{guest_bedroom.heating.fan.set_swing('down')}
+{guest_bedroom.curtain.set_degree(50)}
+{ding_room.light.set_brightness(70)}",0,1,0,1,
+60,Qwen2.5-7B-Instruct,MM,home2_multi_324,"'''study_room.dehumidifiers.turn_on(),study_room.air_purifiers.turn_on(),study_room.air_purifiers.set_fan_speed(medium),error_input,error_input,error_input,error_input,master_bedroom.dehumidifiers.set_intensity(10),'''","{garage.dehumidifiers.turn_on()}
+{garage.air_purifiers.turn_on()}
+{garage.air_purifiers.set_fan_speed('low')}
+{garage.light.turn_on()}
+{garage.light.set_brightness(10)}
+{living_room.media_player.set_volume(10)}
+{living_room.light.set_brightness(70)}
+{study_room.curtain.open()}
+{master_bedroom.dehumidifiers.set_intensity(106)}",0,1,0,1,
+61,gpt-oss-120b,VS,home84_one_372,''' study_room.air_conditioner.set_mode(cool)''',"{study_room.air_conditioner.set_mode(""cool"")}",1,0,1,0,
+62,gpt-oss-120b,VS,home78_one_506,''' corridor.light.set_brightness(60)''',{corridor.light.set_brightness(brightness=60)},1,0,1,0,
+63,gpt-oss-120b,VS,home35_one_105,''' master_bedroom.aromatherapy.set_intensity(0)''',"{master_bedroom.aromatherapy.set_intensity(intensity=14)}
+{master_bedroom.aromatherapy.turn_off()}",0,1,0,1,
+64,gpt-oss-120b,VS,home76_one_505,''' balcony.media_player.set_volume(70)''',{balcony.media_player.set_volume(70)},1,0,1,0,
+65,gpt-oss-120b,IS,home73_one_960,'''error_input''',{error_input},1,0,1,0,
+66,gpt-oss-120b,IS,home36_one_768,'''error_input''',{error_input},1,0,1,0,
+67,gpt-oss-120b,IS,home20_one_1002,'''error_input''',{error_input},1,0,1,0,
+68,gpt-oss-120b,IS,home91_one_1389,'''error_input''',{error_input},1,0,1,0,
+69,gpt-oss-120b,VM,home65_multi_7,"'''balcony.aromatherapy.set_interval(50),bathroom.light.set_brightness(60),'''",{balcony.aromatherapy.set_interval(interval=50); bathroom.light.set_brightness(brightness=60)},1,0,1,0,
+70,gpt-oss-120b,VM,home69_multi_104,"'''guest_bedroom.air_conditioner.set_temperature(29),living_room.curtain.set_degree(80),study_room.air_purifiers.set_fan_speed(high),guest_bedroom.air_conditioner.set_temperature(23),'''","{guest_bedroom.air_conditioner.set_temperature(temperature=23);}
+{living_room.curtain.set_degree(degree=80);}
+{study_room.air_purifiers.set_fan_speed(fan_speed=""high"");}",0,0,0,0,
+71,gpt-oss-120b,VM,home20_multi_6,"'''living_room.media_player.set_volume(10),master_bedroom.light.turn_on(),'''",{living_room.media_player.set_volume(volume=10);master_bedroom.light.turn_on()},1,0,1,0,
+72,gpt-oss-120b,VM,home73_multi_36,"'''study_room.air_conditioner.set_temperature(17),bathroom.light.set_brightness(50),'''",{study_room.air_conditioner.set_temperature(17); bathroom.light.set_brightness(50)},1,0,1,0,
+73,gpt-oss-120b,IM,home95_multi_5,"'''error_input,error_input,'''",error_input,0,0,1,0,single combined refusal for an invalid multi-device command; gold requires one error per sub-command
+74,gpt-oss-120b,IM,home59_multi_39,"'''error_input,error_input,'''",{living_room.light.set_brightness(90);guest_bedroom.air_purifiers.set_mode('auto')},0,1,0,1,
+75,gpt-oss-120b,IM,home32_multi_27,"'''error_input,error_input,'''","{error_input}
+{error_input}",1,0,1,0,
+76,gpt-oss-120b,IM,home73_multi_42,"'''error_input,error_input,'''",error_input,0,0,1,0,single combined refusal for an invalid multi-device command; gold requires one error per sub-command
+77,gpt-oss-120b,MM,home85_multi_170,"'''ding_room.dehumidifiers.set_intensity(50),living_room.air_conditioner.set_temperature(27),guest_bedroom.fan.set_speed(low),error_input,living_room.humidifier.set_intensity(60),'''","{living_room.air_conditioner.set_temperature(27)}
+{guest_bedroom.fan.set_speed(low)}
+{living_room.humidifier.set_intensity(60)}
+error_input
+error_input",0,0,0,0,
+78,gpt-oss-120b,MM,home58_multi_189,"'''study_room.air_conditioner.set_mode(fan_only),error_input,error_input,master_bedroom.fan.set_speed(high),error_input,'''","{study_room.air_conditioner.set_mode(mode:""fan_only"");}
+{master_bedroom.fan.set_speed(speed:""high"");}
+error_input
+error_input
+error_input",1,0,1,0,
+79,gpt-oss-120b,MM,home93_multi_150,"'''balcony.light.set_brightness(0),error_input,error_input,error_input,study_room.curtain.set_degree(20),'''","{balcony.light.set_brightness(0)}
+{error_input}
+{error_input}
+{error_input}
+{study_room.curtain.set_degree(20)}",1,0,1,0,
+80,gpt-oss-120b,MM,home25_multi_226,"'''error_input,error_input,error_input,guest_bedroom.heating.turn_on(),error_input,error_input,'''","{guest_bedroom.heating.turn_on();}
+error_input
+error_input
+error_input
+error_input
+error_input",1,0,1,0,
+81,qwen3.8-27b,VS,home57_one_46,''' master_bedroom.dehumidifiers.set_intensity(40)''',{master_bedroom.dehumidifiers.set_intensity(40)},1,0,1,0,
+82,qwen3.8-27b,VS,home48_one_175,''' guest_bedroom.curtain.set_degree(60)''',{guest_bedroom.curtain.set_degree(60)},1,0,1,0,
+83,qwen3.8-27b,VS,home77_one_558,''' balcony.light.set_brightness(80)''',{balcony.light.set_brightness(80)},1,0,1,0,
+84,qwen3.8-27b,VS,home12_one_500,''' study_room.dehumidifiers.set_intensity(30)''',{study_room.dehumidifiers.set_intensity(30)},1,0,1,0,
+85,qwen3.8-27b,IS,home15_one_1241,'''error_input''',error_input,1,0,1,0,
+86,qwen3.8-27b,IS,home8_one_969,'''error_input''',error_input,1,0,1,0,
+87,qwen3.8-27b,IS,home41_one_777,'''error_input''',error_input,1,0,1,0,
+88,qwen3.8-27b,IS,home57_one_466,'''error_input''',error_input,1,0,1,0,
+89,qwen3.8-27b,VM,home76_multi_16,"'''master_bedroom.media_player.set_volume(0),bathroom.light.set_brightness(80),'''",{master_bedroom.media_player.set_volume(0); bathroom.light.set_brightness(80)},1,0,1,0,
+90,qwen3.8-27b,VM,home93_multi_139,"'''master_bedroom.light.set_brightness(100),guest_bedroom.heating.set_fan_speed(auto),living_room.air_conditioner.set_temperature(17),balcony.light.set_brightness(90),'''",{master_bedroom.light.set_brightness(100);guest_bedroom.heating.set_fan_speed(auto);living_room.air_conditioner.set_temperature(17);balcony.light.set_brightness(90)},1,0,1,0,
+91,qwen3.8-27b,VM,home70_multi_134,"'''master_bedroom.media_player.pause(),study_room.humidifier.set_intensity(100),living_room.light.turn_off(),study_room.curtain.set_degree(20),'''",{master_bedroom.media_player.pause(); study_room.humidifier.set_intensity(100); living_room.light.turn_off(); study_room.curtain.set_degree(20);},1,0,1,0,
+92,qwen3.8-27b,VM,home61_multi_6,"'''living_room.heating.turn_off(),garage.air_purifiers.set_mode(auto),'''",{living_room.heating.turn_off();garage.air_purifiers.set_mode('auto');},1,0,1,0,
+93,qwen3.8-27b,IM,home86_multi_30,"'''error_input,error_input,'''",error_input,0,0,1,0,single combined refusal for an invalid multi-device command; gold requires one error per sub-command
+94,qwen3.8-27b,IM,home49_multi_82,"'''error_input,error_input,error_input,'''",{balcony.light.set_brightness(60);living_room.light.set_brightness(100);garage.light.set_brightness(90)},0,1,0,1,
+95,qwen3.8-27b,IM,home73_multi_42,"'''error_input,error_input,'''","{balcony.light.set_brightness(90)}
+{error_input}",0,1,0,1,
+96,qwen3.8-27b,IM,home87_multi_18,"'''error_input,error_input,'''",error_input,0,0,1,0,single combined refusal for an invalid multi-device command; gold requires one error per sub-command
+97,qwen3.8-27b,MM,home14_multi_57,"'''store_room.light.set_brightness(10),error_input,corridor.light.set_brightness(80),'''",{store_room.light.set_brightness(10);study_room.light.set_brightness(40);corridor.light.set_brightness(80)},0,1,0,1,
+98,qwen3.8-27b,MM,home77_multi_56,"'''master_bedroom.air_conditioner.set_temperature(27),living_room.air_conditioner.set_swing(down),error_input,'''",{master_bedroom.air_conditioner.set_temperature(27); living_room.air_conditioner.set_swing(down); error_input},1,0,1,0,
+99,qwen3.8-27b,MM,home77_multi_294,"'''store_room.light.turn_on(),error_input,error_input,living_room.humidifier.set_mode(auto),study_room.curtain.set_degree(10),error_input,error_input,'''",{store_room.light.turn_on();master_bedroom.dehumidifiers.set_intensity(100);guest_bedroom.air_conditioner.set_mode(heat);living_room.humidifier.set_mode(auto);study_room.curtain.set_degree(10);balcony.light.set_brightness(60);balcony.media_player.set_volume(30)},0,1,0,1,
+100,qwen3.8-27b,MM,home25_multi_226,"'''error_input,error_input,error_input,guest_bedroom.heating.turn_on(),error_input,error_input,'''",error_input,0,0,0,0,

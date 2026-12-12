@@ -1,0 +1,16 @@
+design,reference,home_internet_down_h_per_year,P_beats_ref
+A3 cloud + edge,A2 cloud + cloud,17.8,0.0
+A3 cloud + edge,A2 cloud + cloud,29.0,0.0
+A3 cloud + edge,A2 cloud + cloud,50.0,0.0
+A3 cloud + edge,A2 cloud + cloud,100.0,0.0
+A3 cloud + edge,A2 cloud + cloud,175.0,0.0665
+A3 + registry check,A2 + registry check,17.8,0.198
+A3 + registry check,A2 + registry check,29.0,0.492
+A3 + registry check,A2 + registry check,50.0,0.89525
+A3 + registry check,A2 + registry check,100.0,0.9995
+A3 + registry check,A2 + registry check,175.0,1.0
+A3 + safe fallback,A2 + registry check,17.8,0.05125
+A3 + safe fallback,A2 + registry check,29.0,0.208
+A3 + safe fallback,A2 + registry check,50.0,0.6875
+A3 + safe fallback,A2 + registry check,100.0,0.9935
+A3 + safe fallback,A2 + registry check,175.0,1.0

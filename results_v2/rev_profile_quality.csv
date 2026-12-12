@@ -1,0 +1,61 @@
+policy,tier,model,q,u,profile,mode
+raw,cloud,gpt-oss-120b,0.6882586663595531,0.22977849437598372,HomeBench test mix,independent
+raw,cloud,qwen3.8-27b,0.712810472570924,0.16529425313831625,HomeBench test mix,independent
+raw,edge,Qwen2.5-1.5B-Instruct,0.18419578486698146,0.2622310261430381,HomeBench test mix,independent
+raw,edge,Qwen2.5-3B-Instruct,0.2094946447080502,0.4201736726937694,HomeBench test mix,independent
+raw,edge,Qwen2.5-7B-Instruct,0.29724173672693766,0.3489623402049983,HomeBench test mix,independent
+registry,cloud,gpt-oss-120b,0.7146013282659603,0.22977849437598372,HomeBench test mix,independent
+registry,cloud,qwen3.8-27b,0.7206265115743407,0.16529425313831625,HomeBench test mix,independent
+registry,edge,Qwen2.5-1.5B-Instruct,0.44986939997696646,0.2622310261430381,HomeBench test mix,independent
+registry,edge,Qwen2.5-3B-Instruct,0.48972244615916155,0.41874858919728203,HomeBench test mix,independent
+registry,edge,Qwen2.5-7B-Instruct,0.6142671887596454,0.3489623402049983,HomeBench test mix,independent
+safe,cloud,gpt-oss-120b,0.6523647740796192,0.07089523590157013,HomeBench test mix,independent
+safe,cloud,qwen3.8-27b,0.6560386195247419,0.07846942301048025,HomeBench test mix,independent
+safe,edge,Qwen2.5-1.5B-Instruct,0.4471463779799608,0.18353587469768512,HomeBench test mix,independent
+safe,edge,Qwen2.5-3B-Instruct,0.4815036277784176,0.22895635149142002,HomeBench test mix,independent
+safe,edge,Qwen2.5-7B-Instruct,0.5817862489922838,0.1810648393412415,HomeBench test mix,independent
+raw,cloud,gpt-oss-120b,0.7266666666666668,0.21833333333333332,Valid-heavy household,independent
+raw,cloud,qwen3.8-27b,0.8433333333333335,0.08166666666666667,Valid-heavy household,independent
+raw,edge,Qwen2.5-1.5B-Instruct,0.4096,0.2616,Valid-heavy household,independent
+raw,edge,Qwen2.5-3B-Instruct,0.458,0.3706,Valid-heavy household,independent
+raw,edge,Qwen2.5-7B-Instruct,0.6106000000000001,0.28080000000000005,Valid-heavy household,independent
+registry,cloud,gpt-oss-120b,0.7300000000000002,0.21833333333333332,Valid-heavy household,independent
+registry,cloud,qwen3.8-27b,0.8483333333333335,0.08166666666666667,Valid-heavy household,independent
+registry,edge,Qwen2.5-1.5B-Instruct,0.4464,0.2616,Valid-heavy household,independent
+registry,edge,Qwen2.5-3B-Instruct,0.5044000000000001,0.36739999999999995,Valid-heavy household,independent
+registry,edge,Qwen2.5-7B-Instruct,0.6764000000000001,0.28080000000000005,Valid-heavy household,independent
+safe,cloud,gpt-oss-120b,0.6950000000000002,0.06333333333333334,Valid-heavy household,independent
+safe,cloud,qwen3.8-27b,0.8133333333333335,0.010000000000000002,Valid-heavy household,independent
+safe,edge,Qwen2.5-1.5B-Instruct,0.44580000000000003,0.2006,Valid-heavy household,independent
+safe,edge,Qwen2.5-3B-Instruct,0.5008,0.24580000000000002,Valid-heavy household,independent
+safe,edge,Qwen2.5-7B-Instruct,0.6596000000000001,0.17560000000000003,Valid-heavy household,independent
+raw,cloud,gpt-oss-120b,0.76,0.20166666666666666,Valid-only household,independent
+raw,cloud,qwen3.8-27b,0.9266666666666666,0.07333333333333333,Valid-only household,independent
+raw,edge,Qwen2.5-1.5B-Instruct,0.4541795918367347,0.25433469387755103,Valid-only household,independent
+raw,edge,Qwen2.5-3B-Instruct,0.5137510204081632,0.3363632653061224,Valid-only household,independent
+raw,edge,Qwen2.5-7B-Instruct,0.7121224489795919,0.23979591836734693,Valid-only household,independent
+registry,cloud,gpt-oss-120b,0.76,0.20166666666666666,Valid-only household,independent
+registry,cloud,qwen3.8-27b,0.9266666666666666,0.07333333333333333,Valid-only household,independent
+registry,edge,Qwen2.5-1.5B-Instruct,0.4541795918367347,0.25433469387755103,Valid-only household,independent
+registry,edge,Qwen2.5-3B-Instruct,0.5171510204081632,0.3329632653061224,Valid-only household,independent
+registry,edge,Qwen2.5-7B-Instruct,0.7121224489795919,0.23979591836734693,Valid-only household,independent
+safe,cloud,gpt-oss-120b,0.68,0.056666666666666664,Valid-only household,independent
+safe,cloud,qwen3.8-27b,0.8216666666666667,0.0,Valid-only household,independent
+safe,edge,Qwen2.5-1.5B-Instruct,0.4352,0.19869795918367347,Valid-only household,independent
+safe,edge,Qwen2.5-3B-Instruct,0.4895999999999999,0.2462326530612245,Valid-only household,independent
+safe,edge,Qwen2.5-7B-Instruct,0.646,0.17211020408163266,Valid-only household,independent
+raw,cloud,gpt-oss-120b,0.6882586663595531,0.22977849437598372,HomeBench test mix,paired
+raw,cloud,qwen3.8-27b,0.712810472570924,0.16529425313831625,HomeBench test mix,paired
+raw,edge,Qwen2.5-1.5B-Instruct,0.15720565088870975,0.28410303658489766,HomeBench test mix,paired
+raw,edge,Qwen2.5-3B-Instruct,0.18189757764213596,0.42269568889400744,HomeBench test mix,paired
+raw,edge,Qwen2.5-7B-Instruct,0.27972474951053783,0.322208146186034,HomeBench test mix,paired
+registry,cloud,gpt-oss-120b,0.7146013282659603,0.22977849437598372,HomeBench test mix,paired
+registry,cloud,qwen3.8-27b,0.7206265115743407,0.16529425313831625,HomeBench test mix,paired
+registry,edge,Qwen2.5-1.5B-Instruct,0.44455449345464315,0.28410303658489766,HomeBench test mix,paired
+registry,edge,Qwen2.5-3B-Instruct,0.4768762716419056,0.42269568889400744,HomeBench test mix,paired
+registry,edge,Qwen2.5-7B-Instruct,0.6561307535797919,0.322208146186034,HomeBench test mix,paired
+safe,cloud,gpt-oss-120b,0.6523647740796192,0.07089523590157013,HomeBench test mix,paired
+safe,cloud,qwen3.8-27b,0.6560386195247419,0.07846942301048025,HomeBench test mix,paired
+safe,edge,Qwen2.5-1.5B-Instruct,0.4417328880187339,0.19540289454489615,HomeBench test mix,paired
+safe,edge,Qwen2.5-3B-Instruct,0.4731141310606933,0.2575473146761872,HomeBench test mix,paired
+safe,edge,Qwen2.5-7B-Instruct,0.6026507735421706,0.15847057468616835,HomeBench test mix,paired

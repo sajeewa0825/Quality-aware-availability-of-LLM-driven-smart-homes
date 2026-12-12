@@ -1,0 +1,13 @@
+series,variable,n,lags,Q,p_value,degraded_to_down,down_to_degraded
+"OpenAI API, common window",up sojourns (log),91,5,6.509159889891018,0.25977672656462314,0,0
+"OpenAI API, common window",up sojourns (log),91,10,7.84478487760489,0.643995035773655,0,0
+"OpenAI API, common window",incident durations (log),91,5,1.9835549636629577,0.8514158123910099,0,0
+"OpenAI API, common window",incident durations (log),91,10,7.33777102652013,0.6932186637460267,0,0
+"Anthropic API, common window",up sojourns (log),57,5,0.9423794537828672,0.9670781061807743,0,0
+"Anthropic API, common window",up sojourns (log),57,10,2.8546395726984994,0.9846407949288338,0,0
+"Anthropic API, common window",incident durations (log),58,5,4.51850572272383,0.47741126063912165,0,0
+"Anthropic API, common window",incident durations (log),58,10,12.755409492457138,0.2376704904476824,0,0
+"OpenAI API, full history",up sojourns (log),191,5,32.15467967946047,5.536589132160152e-06,0,1
+"OpenAI API, full history",up sojourns (log),191,10,36.2937857248959,7.492938788267178e-05,0,1
+"OpenAI API, full history",incident durations (log),193,5,6.630284910525391,0.24961993644011127,0,1
+"OpenAI API, full history",incident durations (log),193,10,10.610757819124554,0.38863607644874043,0,1

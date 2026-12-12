@@ -1,0 +1,7 @@
+comparison,factor,break_even,break_even_h_per_year
+A2 cloud + cloud vs A3 cloud + edge,isp_down,0.030683605028954078,268.7883800536377
+A2 cloud + cloud vs A3 cloud + edge,corr,0.7288921406504854,
+A2 + registry check vs A3 + registry check,isp_down,0.003705278161811581,32.458236697469445
+A2 + registry check vs A3 + registry check,corr,0.1750518856721202,
+A2 + registry check vs A3 + safe fallback,isp_down,0.005185737329291822,45.427059004596366
+A2 + registry check vs A3 + safe fallback,corr,0.2323851927497224,

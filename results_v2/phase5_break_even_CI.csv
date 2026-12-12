@@ -1,0 +1,7 @@
+comparison,factor,point,median,CI95_low,CI95_high,share_draws_A3_already_better_at_zero
+A3 cloud + edge vs A2 cloud + cloud,home internet downtime (h/year),268.7883800536377,256.9725522844616,153.66839583587173,419.4133956889364,0.0
+A3 cloud + edge vs A2 cloud + cloud,common-mode outage share,0.7288921406504854,0.7241418122237897,0.6220779654350207,0.855083509192385,0.0
+A3 + registry check vs A2 + registry check,home internet downtime (h/year),32.458236697469445,29.268396111749745,3.290194954580303,64.77162744684414,0.015
+A3 + registry check vs A2 + registry check,common-mode outage share,0.1750518856721202,0.16534146110945552,0.020996243578808974,0.28070667034600816,0.015
+A3 + safe fallback vs A2 + registry check,home internet downtime (h/year),45.427059004596366,41.65235674818207,13.968059972329018,82.38412044542005,0.00225
+A3 + safe fallback vs A2 + registry check,common-mode outage share,0.2323851927497224,0.22462826203835276,0.08797919211277594,0.34018138931788294,0.00225

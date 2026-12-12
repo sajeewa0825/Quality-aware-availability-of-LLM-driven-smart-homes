@@ -1,0 +1,13 @@
+profile,mode,comparison,break_even_h,lo,hi,P_17.8h,P_29h,P_50h,P_100h
+HomeBench test mix,independent,A3 cloud + edge vs A2 cloud + cloud,268.78838005363383,153.66839583587173,419.4133956889364,0.0,0.0,0.0,0.0
+HomeBench test mix,independent,A3 + registry check vs A2 + registry check,32.45823669746392,3.290194954580303,64.77162744684414,0.198,0.492,0.89525,0.9995
+HomeBench test mix,independent,A3 + safe fallback vs A2 + registry check,45.42705900459831,13.968059972329018,82.38412044542005,0.05125,0.208,0.6875,0.9935
+Valid-heavy household,independent,A3 cloud + edge vs A2 cloud + cloud,73.51249398873085,34.10429872339114,122.13920824470831,0.00275,0.01275,0.16725,0.8985
+Valid-heavy household,independent,A3 + registry check vs A2 + registry check,48.499245238098894,17.18376651232577,83.00005145911018,0.0285,0.14825,0.6315,0.99575
+Valid-heavy household,independent,A3 + safe fallback vs A2 + registry check,54.806021763901164,20.792358742893867,94.0278652364119,0.01375,0.08475,0.4885,0.98475
+Valid-only household,independent,A3 cloud + edge vs A2 cloud + cloud,57.792203583721765,23.847365759596055,97.15709451674097,0.00925,0.059,0.4255,0.97975
+Valid-only household,independent,A3 + registry check vs A2 + registry check,57.792203583721765,24.069951647875445,95.58684929231536,0.00775,0.05725,0.43,0.9835
+Valid-only household,independent,A3 + safe fallback vs A2 + registry check,83.97283234750343,41.7754545768166,133.8303406171882,0.0,0.002,0.07575,0.7995
+HomeBench test mix,paired,A3 cloud + edge vs A2 cloud + cloud,296.8839086226952,164.40462773125964,514.9115253793694,0.0,0.0,0.0,0.0
+HomeBench test mix,paired,A3 + registry check vs A2 + registry check,17.58976634366333,0.0,53.13249842409736,0.5305,0.793,0.969,1.0
+HomeBench test mix,paired,A3 + safe fallback vs A2 + registry check,36.94016140878241,7.179265656818966,84.31675242757328,0.1335,0.3555,0.77225,0.99025
